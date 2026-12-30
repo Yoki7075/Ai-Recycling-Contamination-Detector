@@ -1,0 +1,20 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Local datasets and training outputs
+dataset/
+runs/
+*.pt
+!models/best.pt
+*.cache
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

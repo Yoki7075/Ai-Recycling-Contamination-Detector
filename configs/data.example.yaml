@@ -1,0 +1,10 @@
+# Place your licensed YOLO dataset under dataset/recycle_big_fixed_v2/.
+# Paths are relative to this configuration file.
+train: ../dataset/recycle_big_fixed_v2/images/train
+val: ../dataset/recycle_big_fixed_v2/images/val
+test: ../dataset/recycle_big_fixed_v2/images/test
+names:
+  0: paper
+  1: cardboard
+  2: plastic
+  3: metal
